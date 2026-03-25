@@ -1,8 +1,16 @@
 import { useTrainingStore } from "../hooks/useTrainingStore";
 import { IconBulb, IconAdjustments, IconAnalyze } from "@tabler/icons-react";
 import { motion } from "framer-motion";
+import { ModelId } from "../types/training";
 
-const modelHighlights = {
+const modelHighlights: Record<
+  ModelId,
+  {
+    title: string;
+    description: string;
+    recommendations: string[];
+  }
+> = {
   "flux1.dev": {
     title: "Flux1.dev Carton Hyperrealism",
     description:
